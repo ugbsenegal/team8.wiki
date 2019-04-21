@@ -25,7 +25,7 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 
 ## Demo
 <a href="https://youtu.be/M_d6xmyNO3A
-" target="_blank"><img src="https://www.youtube.com/upload_thumbnail?v=M_d6xmyNO3A&t=hqdefault&ts=1555861459242" 
+" target="_blank"><img src="https://github.com/ugbsenegal/team8/blob/master/image.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
