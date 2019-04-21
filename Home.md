@@ -30,7 +30,7 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ## Fichier .apk : 
-https://github.com/ugbsenegal/team8/blob/master/UgbMeteo.apk
+https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 ## Auteurs :
 * 	Ndèye Khady Aidara
 * 	Mouhamadou Lamine Diakhame
