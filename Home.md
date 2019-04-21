@@ -24,9 +24,9 @@ Ces deux informations(ville et pays) sont transmises a Open Weather Map(https://
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
 
 Demo
-[![Demo UgbMeteo](https://github.com/ugbsenegal/team8/blob/master/image.jpg)](https://youtu.be/M_d6xmyNO3A "UgbMeteo")
-Fichier .apk
 
+Fichier .apk
+      [https://github.com/ugbsenegal/team8/blob/master/UgbMeteo.apk](.apk UgbMeteo)
 ## Auteurs :
 * 	Ndèye Khady Aidara
 * 	Mouhamadou Lamine Diakhame
