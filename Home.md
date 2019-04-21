@@ -17,7 +17,7 @@ De même le clic au bouton ## **HEURES DE PRIERE** ramène l’utilisateur à un
 
 ##  Récupération de la Météo
 
-L’application utilise l’API Reverse Géocoding(https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding) de Google qui permet de récupérer à partir de coordonnées géographiques la ville et le pays actuelle de l’utilisateur.
+L’application utilise l’API Reverse Géocoding(https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding) de Google qui permet de récupérer à partir de coordonnées géographiques la ville et le pays actuels de l’utilisateur.
 Ces deux informations(ville et pays) sont transmises a Open Weather Map(https://openweathermap.org/) qui est un service de météo qui dispose de fonctionnalités gratuites et payantes.
 
  ## Récupération Horaires de prières
