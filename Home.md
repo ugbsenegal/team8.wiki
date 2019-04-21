@@ -24,7 +24,9 @@ Ces deux informations(ville et pays) sont transmises a Open Weather Map(https://
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
 
 ## Demo
-{media}(youtube::-M_d6xmyNO3A::420)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=-M_d6xmyNO3A
+" target="_blank"><img src="http://img.youtube.com/vi/-M_d6xmyNO3A/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
 ## Fichier .apk : 
