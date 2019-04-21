@@ -26,7 +26,7 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 ## Demo
 
 ## Fichier .apk : 
-      https://github.com/ugbsenegal/team8/blob/master/UgbMeteo.apk
+      [.apk UgbMeteo](https://github.com/ugbsenegal/team8/blob/master/UgbMeteo.apk)
 ## Auteurs :
 * 	Ndèye Khady Aidara
 * 	Mouhamadou Lamine Diakhame
