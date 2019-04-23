@@ -41,5 +41,6 @@ https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 ### Mouhamadou Lamine Diakhame
 ![Mouhamadou Lamine Diakhame](https://github.com/ugbsenegal/team8/blob/master/mld.jpg)
 ### Ndeye Khady Aidara
+![NKA](https://github.com/ugbsenegal/team8/blob/master/Imnka.jpg)
 
 
