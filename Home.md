@@ -32,6 +32,9 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 ## Vidéo démo
 [![UgnMeteo Presentation](https://github.com/ugbsenegal/team8/blob/master/image.jpg)](https://www.youtube.com/watch?v=M_d6xmyNO3A&feature=youtu.be)
 
+# Test de l'application
+L'application a ete installe et teste sur un périphérique physique. Les valeurs affichées pour la météo ont ete verifiees dans le site d'open Weather Map et il y a concordance. De même pour les heures de prières.
+
 ## Fichier .apk : 
 https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 ## Auteurs :
