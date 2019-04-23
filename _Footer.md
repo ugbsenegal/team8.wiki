@@ -1,1 +1,0 @@
-![](https://github.com/ugbsenegal/team8/commit/bea67d6eaca9d03ee8c5026a99167093a52c48a7#diff-f182a8fbd2081fba5a446d66072428c7)
