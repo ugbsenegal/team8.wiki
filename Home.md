@@ -37,5 +37,6 @@ https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 ## Auteurs :
 ### Mouhamadou Lamine Diakhame
 ![Mouhamadou Lamine Diakhame](https://github.com/ugbsenegal/team8/blob/master/mld.jpg)
+### Ndeye Khady Aidara
 
 
