@@ -1,1 +1,1 @@
-![](https://github.com/ugbsenegal/team8/blob/master/nka.png)
+![](https://github.com/ugbsenegal/team8/blob/master/nka.jpeg)
