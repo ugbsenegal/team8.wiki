@@ -27,28 +27,17 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 ## Captures d'écran
 
 `<p align="center">
-<figure>
   <img src="https://github.com/ugbsenegal/team8/blob/master/im1.png" alt="Ecran Accueil" style="width:100%">
-  <figcaption>Ecran Accueil</figcaption>
-</figure>
 </p>`
 
 `<p align="center">
-<figure>
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im1.png" alt="Ecran Accueil" style="width:100%">
-  <figcaption>Ecran Accueil</figcaption>
-</figure>
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im2.png" alt="Ecran Accueil" style="width:100%">
 </p>`
 
-`<figure align="center">
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im2.png" alt="Details" style="width:100%">
-  <figcaption>Details</figcaption>
-</figure>`
+`<p align="center">
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im3.png" alt="Ecran Accueil" style="width:100%">
+</p>`
 
-`<figure>
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im3.png" alt="Heures de prieres" style="width:100%">
-  <figcaption>Heures de prieres</figcaption>
-</figure>`
 
 
 
