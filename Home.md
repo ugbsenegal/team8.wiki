@@ -25,25 +25,24 @@ Ces deux informations(ville et pays) sont transmises à Open Weather Map(https:/
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
 
 ## Captures d'écran
-`<p align="center">
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im1.png">
-</p>
-`
 
-`<p align="center">
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im2.png">
-</p>
-`
+`<figure>
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im1.png" alt="Ecran Accueil" style="width:100%">
+  <figcaption>Ecran Accueil</figcaption>
+</figure>`
 
-`<p align="center">
-  <img src="https://github.com/ugbsenegal/team8/blob/master/im3.png">
-</p>
-`
-![Ecran Accueil](https://github.com/ugbsenegal/team8/blob/master/im1.png)
+`<figure>
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im2.png" alt="Details" style="width:100%">
+  <figcaption>Details</figcaption>
+</figure>`
 
-![Details](https://github.com/ugbsenegal/team8/blob/master/im2.png)
+`<figure>
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im3.png" alt="Heures de prieres" style="width:100%">
+  <figcaption>Heures de prieres</figcaption>
+</figure>`
 
-![Heures de prieres](https://github.com/ugbsenegal/team8/blob/master/im3.png)
+
+
 ## Vidéo démo
 [![UgnMeteo Presentation](https://github.com/ugbsenegal/team8/blob/master/image.jpg)](https://www.youtube.com/watch?v=M_d6xmyNO3A&feature=youtu.be)
 
