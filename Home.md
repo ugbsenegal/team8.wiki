@@ -1,24 +1,24 @@
-# Présentation de UgbMeteo
+# Présentation de UgbMétéo
 
-**UgbMeteo** est une application Android  qui permet d’avoir des informations sur la météo:
-* 	Température actuelle,
-* 	Température Maximale ,
-* 	Température minimale,
-* 	Température des cinq prochains jours,
-* 	Humidité,
+**UgbMétéo** est une application Android  qui permet d’avoir des informations sur la météo telles que:
+* 	la température actuelle,
+* 	la température maximale ,
+* 	la température minimale,
+* 	la température des cinq prochains jours,
+* 	l'humidité,
 * 	Vitesse du vent,
-* 	Heure lever du soleil
-* 	Heure coucher du soleil
+* 	l'heure de lever du soleil,
+* 	l'heure de coucher du soleil,
 et les horaires de prière.
 
-Au démarrage , l ‘application géolocalise l’utilisateur et lui affiche la date du jour,la température du jour ,les températures minimum et maximum du jour.En plus elle fournit les prévisions météo (température) des cinq jours à venir.
-Au clic du bouton ## **PLUS DETAILS**,l’utilisateur pourra  consulter en détails la météo du jour c’est à dire la température,l’humidité les heures de lever et de coucher du soleil,la latitude ,la longitude et la vitesse du vent.
-De même le clic au bouton ## **HEURES DE PRIERE** ramène l’utilisateur à une autre activité qui affiche les cinq heures de prière de la journée.
+Au démarrage , l ‘application géolocalise l’utilisateur et lui affiche la date du jour,la température du jour ,les températures minimale et maximale du jour.En plus elle fournit les prévisions de la météo (température) des cinq prochains jours.
+Au clic du bouton <<PLUS DETAILS>>,l’utilisateur pourra  consulter en détails la météo du jour c’est à dire la température,l’humidité les heures de lever et de coucher du soleil,la latitude ,la longitude et la vitesse du vent.
+De même le clic au bouton <<HEURES DE PRIERE>> ramène l’utilisateur à une autre activité qui affiche les cinq heures de prière de la journée.
 
 ##  Récupération de la Météo
 
 L’application utilise l’API Reverse Géocoding(https://developers.google.com/maps/documentation/geocoding/intro#ReverseGeocoding) de Google qui permet de récupérer à partir de coordonnées géographiques la ville et le pays actuels de l’utilisateur.
-Ces deux informations(ville et pays) sont transmises a Open Weather Map(https://openweathermap.org/) qui est un service de météo qui dispose de fonctionnalités gratuites et payantes.
+Ces deux informations(ville et pays) sont transmises à Open Weather Map(https://openweathermap.org/) qui est un service de météo qui dispose de fonctionnalités gratuites et payantes.
 
  ## Récupération Horaires de prières
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
