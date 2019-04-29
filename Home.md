@@ -25,6 +25,9 @@ Ces deux informations(ville et pays) sont transmises à Open Weather Map(https:/
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
 
 ## Captures d'écran
+`<p align="center">
+  <img src="https://github.com/ugbsenegal/team8/blob/master/capt3.jpg" alt="Ecran Accueil" style="width:100%">
+</p>`
 
 `<p align="center">
   <img src="https://github.com/ugbsenegal/team8/blob/master/capt1.jpg" alt="Ecran Accueil" style="width:100%">
@@ -33,13 +36,6 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 `<p align="center">
   <img src="https://github.com/ugbsenegal/team8/blob/master/capt2.jpg" alt="Ecran Accueil" style="width:100%">
 </p>`
-
-`<p align="center">
-  <img src="https://github.com/ugbsenegal/team8/blob/master/capt3.jpg" alt="Ecran Accueil" style="width:100%">
-</p>`
-
-
-
 
 ## Vidéo démo
 `<p align="center">
