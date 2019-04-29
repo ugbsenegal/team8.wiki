@@ -6,14 +6,14 @@
 * 	la température minimale,
 * 	la température des cinq prochains jours,
 * 	l'humidité,
-* 	Vitesse du vent,
+* 	la vitesse du vent,
 * 	l'heure de lever du soleil,
 * 	l'heure de coucher du soleil,
 et les horaires de prière.
 
 Au démarrage , l ‘application géolocalise l’utilisateur et lui affiche la date du jour,la température du jour ,les températures minimale et maximale du jour.En plus elle fournit les prévisions de la météo (température) des cinq prochains jours.
 Au clic du bouton "PLUS DETAILS",l’utilisateur pourra  consulter en détails la météo du jour c’est à dire la température,l’humidité les heures de lever et de coucher du soleil,la latitude ,la longitude et la vitesse du vent.
-De même le clic au bouton #<<HEURES DE PRIERE>> ramène l’utilisateur à une autre activité qui affiche les cinq heures de prière de la journée.
+De même le clic au bouton "HEURES DE PRIERE" ramène l’utilisateur à une autre activité qui affiche les cinq heures de prière de la journée.
 
 ##  Récupération de la Météo
 
@@ -33,7 +33,7 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 [![UgnMeteo Presentation](https://github.com/ugbsenegal/team8/blob/master/image.jpg)](https://www.youtube.com/watch?v=M_d6xmyNO3A&feature=youtu.be)
 
 # Test de l'application
-L'application a été installée et testée sur un périphérique physique. Les valeurs affichées pour la météo ont été vérifiées dans le site d'Open Weather Map et il y a concordance. De même pour les heures de prières.Pour les températures minimale et maximale des prochains jours, l'api nous renvoie 8 valeurs pour chacune des températures. On prend le min des 8 valeurs minimales pour la température minimale, de même pour la température maximale.
+L'application a été installée et testée sur un périphérique physique. Les valeurs affichées pour la météo ont été vérifiées dans le site d'Open Weather Map et il y a concordance de même que pour les heures de prières.Pour les températures minimale et maximale des prochains jours, l'api nous renvoie 8 valeurs pour chacune des températures. On prend le min des 8 valeurs minimales pour la température minimale, de même pour la température maximale.
 
 ## Fichier .apk : 
 https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
