@@ -11,6 +11,7 @@
 * 	l'heure de coucher du soleil,
 et les horaires de prière.
 
+
 Au démarrage , l ‘application géolocalise l’utilisateur et lui affiche la date du jour,la température du jour ,les températures minimale et maximale du jour.En plus elle fournit les prévisions de la météo (température) des cinq prochains jours.
 Au clic du bouton "PLUS DETAILS",l’utilisateur pourra  consulter en détails la météo du jour c’est à dire la température,l’humidité les heures de lever et de coucher du soleil,la latitude ,la longitude et la vitesse du vent.
 De même le clic au bouton "HEURES DE PRIERE" ramène l’utilisateur à une autre activité qui affiche les cinq heures de prière de la journée.
@@ -24,6 +25,20 @@ Ces deux informations(ville et pays) sont transmises à Open Weather Map(https:/
 Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
 
 ## Captures d'écran
+`<p align="center">
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im1.png">
+</p>
+`
+
+`<p align="center">
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im2.png">
+</p>
+`
+
+`<p align="center">
+  <img src="https://github.com/ugbsenegal/team8/blob/master/im3.png">
+</p>
+`
 ![Ecran Accueil](https://github.com/ugbsenegal/team8/blob/master/im1.png)
 
 ![Details](https://github.com/ugbsenegal/team8/blob/master/im2.png)
