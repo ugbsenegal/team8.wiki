@@ -54,7 +54,7 @@ https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 ### Ndeye Khady Aidara
 ![NKA](https://github.com/ugbsenegal/team8/blob/master/Imnka.jpg)
 
-# References
+# Références
 * [Google Developers](https://developer.android.com/training/location/retrieve-current)
 * [Stack Overflow](https://stackoverflow.com/)
 
