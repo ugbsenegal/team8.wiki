@@ -40,7 +40,7 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 
 ## Vidéo démo
 `<p align="center">
-  <a href = "https://www.youtube.com/watch?v=M_d6xmyNO3A&feature=youtu.be"><img src="https://github.com/ugbsenegal/team8/blob/master/image.jpg" alt="UgbMeteo Presentation" style="width:100%">
+  <a href = "https://www.youtube.com/watch?v=M_d6xmyNO3A&feature=youtu.be"><img src="https://github.com/ugbsenegal/team8/blob/master/final.jpg" style="width:100%">
 </p>`
 
 # Test de l'application
