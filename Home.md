@@ -22,7 +22,7 @@ L’application utilise l’API Reverse Géocoding(https://developers.google.com
 Ces deux informations(ville et pays) sont transmises à Open Weather Map(https://openweathermap.org/) qui est un service de météo qui dispose de fonctionnalités gratuites et payantes.
 
  ## Récupération Horaires de prières
-Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api
+Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/prayer-times-api. L'api nous renvoie les horaires de priere de l'ensemble des jours du mois. Grace a des fonctions utilitaires qui nous renvoient la date courante, nous recuperons les heures de priere de la date du jour.
 
 ## Captures d'écran
 `<p align="center">
