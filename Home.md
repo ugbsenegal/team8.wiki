@@ -47,7 +47,7 @@ Les horaires de prières (en UTC) sont récupérées depuis https://aladhan.com/
 L'application a été installée et testée sur un périphérique physique. Les valeurs affichées pour la météo ont été vérifiées dans le site d'Open Weather Map et il y a concordance de même que pour les heures de prières. Pour les températures minimale et maximale des prochains jours, l'api nous renvoie 8 valeurs pour chacune des températures. On prend le minimum des 8 valeurs minimales pour la température minimale, de même  que pour la température maximale.
 
 ## Fichier .apk : 
-https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
+https://github.com/ugbsenegal/team8/blob/master/final.apk
 ## Auteurs :
 ### Mouhamadou Lamine Diakhame
 ![Mouhamadou Lamine Diakhame](https://github.com/ugbsenegal/team8/blob/master/mld.jpg)
