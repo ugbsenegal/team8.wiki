@@ -59,7 +59,7 @@ https://github.com/ugbsenegal/team8/raw/master/UgbMeteo.apk
 * [Stack Overflow](https://stackoverflow.com/)
 
 # Source des images
-[http://ognature.com/mountain-sky-sunset-cloud-yellow-evening-wallpaper-free/](http://ognature.com/mountain-sky-sunset-cloud-yellow-evening-wallpaper-free/)
-[https://www.freeiconspng.com/img/11063](https://www.freeiconspng.com/img/11063)
+* [http://ognature.com/mountain-sky-sunset-cloud-yellow-evening-wallpaper-free/](http://ognature.com/mountain-sky-sunset-cloud-yellow-evening-wallpaper-free/)
+* [https://www.freeiconspng.com/img/11063](https://www.freeiconspng.com/img/11063)
 
 
